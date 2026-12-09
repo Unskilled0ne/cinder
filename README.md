@@ -1,3 +1,5 @@
+> **Moved.** This project now lives in [`defense-stack/cinder`](https://github.com/Unskilled0ne/defense-stack/tree/main/cinder) with its full history. This repository is archived.
+
 # cinder
 
 **Linux DFIR triage: forensically sound evidence collection, a merged incident timeline, and persistence hunting mapped to MITRE ATT&CK.**
